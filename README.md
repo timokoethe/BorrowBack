@@ -89,7 +89,8 @@ account because these records can sync to iCloud.
 
 ### Website
 
-The separate landing page lives in [`website/`](website/). To run it locally:
+The separate landing page lives in [`website/`](website/). With Node.js 24 or
+later installed, run:
 
 ```sh
 cd website
