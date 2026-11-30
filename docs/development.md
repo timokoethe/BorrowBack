@@ -1,6 +1,7 @@
 # Native development
 
-Requires Xcode 26 or later and iOS/iPadOS 26 or later. Open
+Building the app requires Xcode 27.1 or later for the iOS 27.1 SDK and its
+iPhone Duo toolbar APIs. The app runs on iOS/iPadOS 26 or later. Open
 `app/apple/BorrowBack.xcodeproj` and select the `BorrowBack` scheme.
 
 ## Signing and iCloud
