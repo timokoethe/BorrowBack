@@ -8,10 +8,11 @@ shows its current features, and links to its App Store listing.
 
 ## Getting Started
 
-Install dependencies if needed, then run the development server:
+Use Node.js 24 or later for local development, including linting. From this
+directory, install the locked dependencies and start the development server:
 
 ```bash
-npm install
+npm ci
 npm run dev
 ```
 
