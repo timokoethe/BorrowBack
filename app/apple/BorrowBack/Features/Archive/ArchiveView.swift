@@ -95,7 +95,7 @@ struct ArchiveView: View {
                 appInfoAction.toolbarItem
             }
         }
-        .toolbar(usesVerticalToolbar ? .visible : .hidden, for: .navigationBar)
+        .toolbarVisibility(usesVerticalToolbar ? .visible : .hidden, for: .navigationBar)
         .sheet(isPresented: $isShowingAppInfo) {
             AppInfoView()
                 .formPresentation(isExpanded: horizontalSizeClass == .regular, preferredHeight: 340)

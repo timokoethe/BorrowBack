@@ -153,7 +153,7 @@ struct HomeView: View {
                 addLoanAction.toolbarItem
             }
         }
-        .toolbar(usesVerticalToolbar ? .visible : .hidden, for: .navigationBar)
+        .toolbarVisibility(usesVerticalToolbar ? .visible : .hidden, for: .navigationBar)
         .persistenceErrorAlert(
             isPresented: $isShowingPersistenceError,
             message: "The change could not be saved."
