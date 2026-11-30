@@ -23,7 +23,7 @@
 ## At a Glance
 
 BorrowBack is available for free on the
-[App Store](https://apps.apple.com/de/app/borrowback-verleih-tracker/id6803524362).
+[App Store](https://apps.apple.com/us/app/borrowback-item-loan-tracker/id6803524362).
 Visit the [website](https://borrowback.itstimo.me/) for features and FAQs.
 
 <p align="center">
