@@ -5,11 +5,11 @@ import { SiteFooter } from "../components/SiteFooter";
 export const metadata = createPageMetadata({
   title: "Privacy Policy — BorrowBack",
   description:
-    "How the BorrowBack iPhone app and this website handle data, including automatic iCloud synchronization of loan records when iCloud is enabled for the app.",
+    "How the BorrowBack app handles loan records, contact details, and private iCloud sync on iPhone and iPad, and how this website uses analytics.",
   path: "/privacy",
 });
 
-const lastUpdated = "16 November 2026";
+const lastUpdated = "30 November 2026";
 
 export default function PrivacyPage() {
   return (
@@ -24,7 +24,7 @@ export default function PrivacyPage() {
         <p className="eyebrow">Legal</p>
         <h1 className="display">Privacy Policy</h1>
         <p className="legal-lead">
-          BorrowBack is a free iPhone app for keeping track of items you lend.
+          BorrowBack is a free app for iPhone and iPad that helps you track items you lend.
           This Privacy Policy explains how BorrowBack (&ldquo;BorrowBack,&rdquo;
           &ldquo;we,&rdquo; &ldquo;us,&rdquo; or &ldquo;our&rdquo;) handles
           information when you use the app and this website. The short version:

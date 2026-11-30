@@ -65,7 +65,7 @@ const promises = [
   {
     icon: ShieldCheck,
     title: "Private by design",
-    text: "Your loans are stored on your iPhone and can sync through your private iCloud account. We cannot access your loan records.",
+    text: "Your loans are stored on your device and can sync through your private iCloud account. We cannot access your loan records.",
   },
   {
     icon: UserRound,
@@ -81,12 +81,12 @@ const promises = [
 
 const faq = [
   {
-    q: "Which devices and iOS versions are supported?",
-    a: "BorrowBack is designed for iPhone and requires iOS 26 or later. The app is available in English and German and follows your app or system language settings.",
+    q: "Which devices does BorrowBack support?",
+    a: "BorrowBack runs on iPhone with iOS 26 or later and on iPad with iPadOS 26 or later. The app is available in English and German and follows your app or system language settings.",
   },
   {
     q: "Where is my data stored, and do I need iCloud?",
-    a: "Your loans are stored on your iPhone and work without iCloud. If iCloud is enabled for BorrowBack in your device settings, they also sync through your private iCloud account across devices signed in to the same Apple Account. We cannot access your loan records.",
+    a: "Your loans are stored on your device and work without iCloud. If iCloud is enabled for BorrowBack in your device settings, they also sync through your private iCloud account across devices signed in to the same Apple Account. We cannot access your loan records.",
   },
   {
     q: "Does BorrowBack support accessibility features?",
@@ -123,7 +123,7 @@ export default function Home() {
         <section className="shell hero">
           <div>
             <p className="hero-meta">
-              Free · No account · iPhone
+              Free · No account · iPhone and iPad
             </p>
             <h1 className="display">
               Never forget what you <span className="accent">lent</span>
@@ -179,6 +179,7 @@ export default function Home() {
               </h2>
               <p className="prose lead">
                 Type a borrower&rsquo;s name or choose a contact, then set a due date.
+                If the contact has a photo, it appears beside their name on the loan.
                 Add notes for the details you want to remember.
               </p>
               <ul className="checklist">
@@ -303,7 +304,7 @@ export default function Home() {
           <div className="cta">
             <Image src={appIcon} alt="The BorrowBack app icon" width={84} height={84} />
             <div>
-              <span className="eyebrow">BorrowBack for iPhone</span>
+              <span className="eyebrow">BorrowBack for iPhone and iPad</span>
               <h2 className="display">Lend it. Track it. Get it back</h2>
               <p>
                 BorrowBack is now available as a free download on the App Store.

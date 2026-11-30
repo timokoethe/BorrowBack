@@ -23,7 +23,7 @@ Edit the main page in [`app/page.tsx`](app/page.tsx).
 ## Relationship to the App
 
 Keep website messaging aligned with the current iOS app state. BorrowBack is
-available as a free iPhone app on the App Store. The shared App Store URL in
+available as a free app for iPhone and iPad on the App Store. The shared App Store URL in
 `lib/seo.ts` powers the download buttons and structured download data.
 
 ## Scripts
