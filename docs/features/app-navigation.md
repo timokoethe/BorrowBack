@@ -25,9 +25,11 @@ As a user, I want to switch between the overview and the archive so that I can r
 - Both tabs use the shared BorrowBack wordmark and a screen-specific section
   heading.
 - The selected tab uses the app's accent color.
-- The overview's add button and the archive's information button use equally
-  sized circular accent backgrounds.
-- The archive header provides the information access described in
-  [App Information](app-information.md).
+- When the system bars are horizontal, the overview's add button and the archive's
+  [information button](app-information.md) appear beside the wordmark with
+  equally sized circular accent backgrounds.
+- When iPhone Duo uses a vertical system bar, the overview's add button and the
+  archive's information button appear in that bar. The wordmark stays above
+  each list.
 - The app supports iPhone and iPad; iPad supports all four interface orientations and resizable windows.
 - Layout changes preserve the current navigation and unsaved form input.

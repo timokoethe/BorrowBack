@@ -32,7 +32,6 @@ struct ContentView: View {
                             presentedSheet = .reminder(message)
                         }
                     )
-                    .toolbar(.hidden, for: .navigationBar)
                     .navigationDestination(for: HomeRoute.self) { route in
                         switch route {
                         case .addLoan:
@@ -45,7 +44,6 @@ struct ContentView: View {
             Tab("Archive", systemImage: "archivebox") {
                 NavigationStack {
                     ArchiveView()
-                        .toolbar(.hidden, for: .navigationBar)
                 }
             }
         }

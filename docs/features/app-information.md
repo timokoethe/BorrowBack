@@ -19,8 +19,9 @@ the privacy policy and check which version is installed.
 
 ## Acceptance Criteria
 
-- An information button appears beside the BorrowBack wordmark at the top of
-  the archive, matching the overview's add button.
+- The archive's information button appears beside the BorrowBack wordmark when
+  the system bars are horizontal. It appears in the system toolbar when iPhone
+  Duo uses a vertical bar.
 - Tapping the button opens an information sheet.
 - The sheet links to the BorrowBack website and privacy policy.
 - The sheet shows the installed app version.
