@@ -17,7 +17,7 @@
   <a href="https://github.com/timokoethe/BorrowBack/releases/latest"><img src="https://img.shields.io/github/v/release/timokoethe/BorrowBack?color=0E7C86" alt="Latest release"></a>
   <img src="https://img.shields.io/badge/UI-SwiftUI-0E7C86" alt="SwiftUI">
   <img src="https://img.shields.io/badge/platform-iOS%2026-0E7C86" alt="iOS 26">
-  <img src="https://img.shields.io/badge/Xcode-26-0E7C86" alt="Xcode 26">
+  <img src="https://img.shields.io/badge/Xcode-27.1%2B-0E7C86" alt="Xcode 27.1 or later">
 </p>
 
 ## At a Glance
@@ -74,7 +74,8 @@ The website uses Vercel Web Analytics separately from the app.
 
 ### Native iOS app
 
-You need Xcode 26 or later and an iPhone, iPad, or simulator running iOS/iPadOS 26 or later.
+You need Xcode 27.1 or later to build the app and an iPhone, iPad, or simulator
+running iOS/iPadOS 26 or later to run it.
 
 Open the project and run the `BorrowBack` scheme:
 
