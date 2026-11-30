@@ -13,6 +13,7 @@ struct HomeView: View {
     @Environment(\.currentDay) private var today
     @Environment(\.locale) private var locale
     @Environment(\.modelContext) private var modelContext
+    @Environment(\.usesVerticalToolbar) private var usesVerticalToolbar
     @Query(
         filter: #Predicate<Loan> { $0.returnedAt == nil },
         sort: \Loan.dueDate
@@ -36,29 +37,7 @@ struct HomeView: View {
 
     var body: some View {
         List {
-            HStack(alignment: .center) {
-                BorrowBackWordmark(animatesOnAppear: true)
-
-                Spacer()
-
-                Button(action: onAddLoan) {
-                    Image(systemName: "plus")
-                        .font(.headline.weight(.semibold))
-                        .frame(width: 24, height: 24)
-                }
-                .buttonStyle(.glassProminent)
-                .buttonBorderShape(.circle)
-                .controlSize(.regular)
-                .accessibilityLabel("New Loan")
-                .accessibilityInputLabels([
-                    Text("New Loan"),
-                    Text("Add loan"),
-                    Text("Plus")
-                ])
-            }
-                .listRowInsets(.init(top: 20, leading: 20, bottom: 18, trailing: 20))
-                .listRowSeparator(.hidden)
-                .listRowBackground(Color.clear)
+            addLoanAction.header(showsAction: !usesVerticalToolbar)
 
             HStack(alignment: .firstTextBaseline) {
                 Text("Active loans")
@@ -169,9 +148,25 @@ struct HomeView: View {
             )
             .allowsHitTesting(false)
         }
+        .toolbar {
+            if usesVerticalToolbar {
+                addLoanAction.toolbarItem
+            }
+        }
+        .toolbar(usesVerticalToolbar ? .visible : .hidden, for: .navigationBar)
         .persistenceErrorAlert(
             isPresented: $isShowingPersistenceError,
             message: "The change could not be saved."
+        )
+    }
+
+    private var addLoanAction: LoanTabAction {
+        LoanTabAction(
+            title: "New Loan",
+            systemImage: "plus",
+            inputLabels: [Text("New Loan"), Text("Add loan"), Text("Plus")],
+            isPrimary: true,
+            action: onAddLoan
         )
     }
 

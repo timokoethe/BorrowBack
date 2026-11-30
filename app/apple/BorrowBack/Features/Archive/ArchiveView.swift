@@ -12,6 +12,7 @@ struct ArchiveView: View {
     @Environment(\.horizontalSizeClass) private var horizontalSizeClass
     @Environment(\.accessibilityReduceMotion) private var accessibilityReduceMotion
     @Environment(\.modelContext) private var modelContext
+    @Environment(\.usesVerticalToolbar) private var usesVerticalToolbar
     @Query(
         filter: #Predicate<Loan> { $0.returnedAt != nil }
     ) private var loans: [Loan]
@@ -20,26 +21,7 @@ struct ArchiveView: View {
 
     var body: some View {
         List {
-            HStack(alignment: .center) {
-                BorrowBackWordmark(animatesOnAppear: true)
-
-                Spacer()
-
-                Button {
-                    isShowingAppInfo = true
-                } label: {
-                    Image(systemName: "info")
-                        .font(.headline.weight(.semibold))
-                        .frame(width: 24, height: 24)
-                }
-                .buttonStyle(.glassProminent)
-                .buttonBorderShape(.circle)
-                .controlSize(.regular)
-                .accessibilityLabel("About BorrowBack")
-            }
-            .listRowInsets(.init(top: 20, leading: 20, bottom: 18, trailing: 20))
-            .listRowSeparator(.hidden)
-            .listRowBackground(Color.clear)
+            appInfoAction.header(showsAction: !usesVerticalToolbar)
 
             Text("Archive")
                 .font(.title3.weight(.bold))
@@ -108,6 +90,12 @@ struct ArchiveView: View {
             )
             .allowsHitTesting(false)
         }
+        .toolbar {
+            if usesVerticalToolbar {
+                appInfoAction.toolbarItem
+            }
+        }
+        .toolbar(usesVerticalToolbar ? .visible : .hidden, for: .navigationBar)
         .sheet(isPresented: $isShowingAppInfo) {
             AppInfoView()
                 .formPresentation(isExpanded: horizontalSizeClass == .regular, preferredHeight: 340)
@@ -116,6 +104,12 @@ struct ArchiveView: View {
             isPresented: $isShowingPersistenceError,
             message: "The change could not be saved."
         )
+    }
+
+    private var appInfoAction: LoanTabAction {
+        LoanTabAction(title: "About BorrowBack", systemImage: "info") {
+            isShowingAppInfo = true
+        }
     }
 
     private var sortedLoans: [Loan] {
