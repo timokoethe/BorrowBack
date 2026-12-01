@@ -62,7 +62,11 @@ struct ContentView: View {
                         .formPresentation(isExpanded: horizontalSizeClass == .regular)
                 case .reminder(let message):
                     LoanReminderView(message: message)
-                        .formPresentation(isExpanded: horizontalSizeClass == .regular, preferredHeight: 500)
+                        .formPresentation(
+                            isExpanded: horizontalSizeClass == .regular,
+                            preferredHeight: 500,
+                            compactDetent: .height(430)
+                        )
                 }
             }
         }
