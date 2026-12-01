@@ -36,7 +36,7 @@ BorrowBack is a native iOS app for tracking items that have been lent to other p
 - Runtime persistence must fail closed. If the persistent container cannot be created, show the unavailable state and do not silently fall back to an in-memory container.
 - In-memory containers are appropriate for previews and tests only.
 - Handle save failures explicitly. Roll back or remove pending changes as appropriate, keep the UI state consistent, and show the existing localized error treatment.
-- Use `LoanService` for persisted loan mutations; keep validation, edit merging, saving, and rollback there.
+- Route user-initiated changes to persisted loans through `LoanService`, which handles validation, edit merging, saving, and rollback. `SampleDataSeeder` manages debug sample loans at launch.
 
 ## UI and Localization
 
