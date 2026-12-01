@@ -1,0 +1,4 @@
+interface:
+  display_name: "Draft BorrowBack TestFlight Notes"
+  short_description: "Draft English TestFlight notes for a BorrowBack beta"
+  default_prompt: "Use $testflight-test-notes to draft English What to Test copy for the latest BorrowBack beta."
