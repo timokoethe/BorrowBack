@@ -13,7 +13,7 @@ struct LoanReminderView: View {
     @State private var isShowingSendError = false
     @State private var hasCopied = false
     @FocusState private var isEditing: Bool
-    @ScaledMetric(relativeTo: .body) private var editorHeight = 180.0
+    @ScaledMetric(relativeTo: .body) private var editorHeight = 148.0
 
     init(message: LoanReminderMessage) {
         self.message = message
@@ -22,51 +22,52 @@ struct LoanReminderView: View {
 
     var body: some View {
         NavigationStack {
-            VStack(spacing: 16) {
-                VStack(alignment: .leading, spacing: 8) {
-                    Text("Reminder message")
-                        .font(.headline)
-                        .foregroundStyle(Color("DeepInk"))
+            ScrollView {
+                VStack(spacing: 16) {
+                    VStack(alignment: .leading, spacing: 8) {
+                        Text("Reminder message")
+                            .font(.headline)
+                            .foregroundStyle(Color("DeepInk"))
 
-                    TextEditor(text: $text)
-                        .focused($isEditing)
-                        .scrollContentBackground(.hidden)
-                        .frame(maxHeight: editorHeight)
-                        .padding(8)
-                        .background(.background, in: RoundedRectangle(cornerRadius: 12))
-                        .accessibilityLabel("Reminder message")
-                }
-
-                VStack(spacing: 12) {
-                    Button(action: send) {
-                        Label("Send", systemImage: "paperplane")
-                            .frame(maxWidth: .infinity)
+                        TextEditor(text: $text)
+                            .focused($isEditing)
+                            .scrollContentBackground(.hidden)
+                            .frame(height: editorHeight)
+                            .padding(8)
+                            .background(.background, in: RoundedRectangle(cornerRadius: 12))
+                            .accessibilityLabel("Reminder message")
                     }
-                    .buttonStyle(.borderedProminent)
 
-                    Button {
-                        UIPasteboard.general.string = text
-                        hasCopied = true
-                    } label: {
-                        Label(
-                            hasCopied ? LocalizedStringKey("Copied") : LocalizedStringKey("Copy"),
-                            systemImage: hasCopied ? "checkmark" : "doc.on.doc"
-                        )
-                            .frame(maxWidth: .infinity)
+                    VStack(spacing: 12) {
+                        Button(action: send) {
+                            Label("Send", systemImage: "paperplane")
+                                .frame(maxWidth: .infinity)
+                        }
+                        .buttonStyle(.borderedProminent)
+
+                        Button {
+                            UIPasteboard.general.string = text
+                            hasCopied = true
+                        } label: {
+                            Label(
+                                hasCopied ? LocalizedStringKey("Copied") : LocalizedStringKey("Copy"),
+                                systemImage: hasCopied ? "checkmark" : "doc.on.doc"
+                            )
+                                .frame(maxWidth: .infinity)
+                        }
+                        .buttonStyle(.bordered)
                     }
-                    .buttonStyle(.bordered)
+                    .labelStyle(.titleAndIcon)
+                    .controlSize(.large)
+                    .disabled(text.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty)
                 }
-                .labelStyle(.titleAndIcon)
-                .controlSize(.large)
-                .disabled(text.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty)
+                .padding(20)
             }
-            .padding(20)
-            .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .top)
             .background(Color("WarmIvory"))
             .navigationTitle("Reminder message")
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
-                ToolbarItem(placement: .cancellationAction) {
+                ToolbarItem(placement: .topBarLeading) {
                     Button {
                         dismiss()
                     } label: {

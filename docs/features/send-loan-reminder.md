@@ -31,7 +31,9 @@ an upcoming or missed return date with little effort.
   above an editable message containing the item and due date, followed by
   full-width Send and Copy buttons with leading paper-plane and copy symbols.
 - The message field has a compact height that scales with the text size;
-  longer messages can be scrolled inside the field.
+  longer messages can be scrolled inside the field. When vertical space is
+  limited, the sheet content scrolls so the editor keeps its height and both
+  actions remain reachable.
 - The sheet has an inline Reminder message navigation title and a leading
   close (X) button, matching the edit-loan sheet's navigation layout.
 - Send opens the system SMS/iMessage composer with the stored phone number
@@ -52,4 +54,5 @@ an upcoming or missed return date with little effort.
 - Closing the system composer returns to the reminder sheet with its draft
   intact, including after cancellation or a send failure. Further edits made
   inside the system composer are not copied back to the sheet.
-- The sheet uses a preferred height suited to the message editor and actions in wide layouts; compact layouts retain medium and large sheet sizes.
+- The sheet opens at a height suited to the message editor and actions. In
+  compact layouts, it can also expand to full height.
