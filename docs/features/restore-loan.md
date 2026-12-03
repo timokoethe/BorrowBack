@@ -18,7 +18,7 @@ As a user, I want to move an archived loan back to my active loans so that a ret
 
 ## Acceptance Criteria
 
-- Swiping an archived loan from the leading edge reveals a restore action.
+- Swiping an archived loan from the leading edge reveals a restore action. A full swipe also restores the loan.
 - Long-pressing an archived loan reveals a context menu with a restore action.
 - Completing the action clears the return time of the loan.
 - A restored loan leaves the archive and appears in the active overview.

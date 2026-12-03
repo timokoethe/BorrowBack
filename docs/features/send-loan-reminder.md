@@ -54,5 +54,5 @@ an upcoming or missed return date with little effort.
 - Closing the system composer returns to the reminder sheet with its draft
   intact, including after cancellation or a send failure. Further edits made
   inside the system composer are not copied back to the sheet.
-- The sheet opens at a height suited to the message editor and actions. In
-  compact layouts, it can also expand to full height.
+- In compact layouts, the sheet opens at 430 points and can expand to full
+  height. In wide layouts, the preferred height scales with text size.

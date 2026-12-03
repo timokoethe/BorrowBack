@@ -22,8 +22,9 @@
 
 ## At a Glance
 
-BorrowBack is available for free on the
+The public iPhone release is free on the
 [App Store](https://apps.apple.com/us/app/borrowback-item-loan-tracker/id6803524362).
+This repository also includes native iPad support in the current source.
 Visit the [website](https://borrowback.itstimo.me/) for features and FAQs.
 
 <p align="center">
@@ -43,9 +44,10 @@ Visit the [website](https://borrowback.itstimo.me/) for features and FAQs.
 - **Stay oriented:** See active loans at a glance, including borrower, due date,
   and a clear status indicator.
 - **Capture the essentials:** Record an item, borrower, lending date, and due
-  date in a focused form.
+  date, with optional notes for extra details.
 - **Use the system contact picker:** Link a borrower without granting the app
-  broad access to the Contacts database.
+  broad access to the Contacts database. When available, a saved contact photo
+  appears alongside the borrower on loan cards.
 - **Follow up:** Edit a reminder for a linked contact, then send it through
   the system SMS/iMessage composer or copy the text.
 - **Complete the lifecycle:** Edit, return, restore, archive, and delete loans.
@@ -55,7 +57,8 @@ Visit the [website](https://borrowback.itstimo.me/) for features and FAQs.
 - **Use the app in English or German:** Interface text and date presentation
   respond to the selected locale.
 
-See [feature documentation](docs/features/) for behavior and acceptance criteria.
+See [feature documentation](docs/features/) for behavior and acceptance criteria
+in the current source.
 
 ## Privacy by Design
 

@@ -44,8 +44,9 @@ and its Send and Copy buttons visible before capturing. The seeded loans do not
 include contact links or phone numbers; link a sample contact in the loan's edit
 form first.
 
-Use these exact names to replace the images referenced by the website and README.
-Each command writes one framed image to each output directory, for example
+Use these exact names to replace the images referenced by the website. The
+root README uses HomeView, AddView, and ArchiveView. Each command writes one
+framed image to each output directory, for example
 `docs/assets/HomeView.png` and `website/public/screens/HomeView.png`.
 
 The name is optional; without it, the filename is `simulator-framed.png`.

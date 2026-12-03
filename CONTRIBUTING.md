@@ -27,7 +27,8 @@ For UI changes:
 - make controls easy to understand
 - preserve accessibility labels for icon-only controls
 - keep English and German user-facing strings in sync
-- consider different iPhone screen sizes
+- check iPhone and iPad layouts, including narrow iPad windows, using the
+  [adaptive layout checklist](docs/development.md#adaptive-layout-verification)
 
 For data or persistence changes:
 

@@ -28,8 +28,9 @@ details such as accessories or the item's condition.
 - A visible counter shows the current character count and limit.
 - At 200 characters, further input cannot increase the visible text; deleting
   or replacing characters remains possible.
-- Pasting text below the limit keeps only the first 200 characters of the
-  resulting notes without splitting emoji or other combined characters.
+- If the field has fewer than 200 characters and a paste exceeds the limit,
+  only the first 200 characters of the resulting text are kept, without
+  splitting emoji or other combined characters.
 - A loan can be saved without notes; empty or whitespace-only notes are absent.
 - Saving removes surrounding whitespace from notes and preserves internal line breaks.
 - Editing opens with the saved notes and allows changing or clearing them.

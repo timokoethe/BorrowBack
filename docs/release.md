@@ -1,7 +1,6 @@
 # Releases
 
-BorrowBack releases are triggered by Git tags. A release tag is consumed by
-three processes:
+BorrowBack releases are triggered by Git tags. A supported release tag is consumed by three processes:
 
 - GitHub Actions creates the GitHub Release and its generated release notes.
 - GitHub Actions then deploys the website in [`website/`](../website/) to Vercel.
@@ -33,12 +32,11 @@ vMAJOR.MINOR.PATCH
 vMAJOR.MINOR.PATCH-betaN
 ```
 
-Other suffixes, a missing `v`, or beta number `0` are not supported. The GitHub
-release workflow and the Xcode Cloud pre-build script validate the tag
-independently and reject the same set of invalid tags.
-The pre-build script validates the complete tag before deriving version values
-or changing the project. Incomplete suffixes such as `v1.0.0-` and
-`v1.0.0-beta` are rejected as well.
+Other suffixes, a missing `v`, or beta number `0` are not supported. The GitHub Actions workflow triggers on tags starting with `v` and validates
+the complete tag before creating a release. The Xcode Cloud pre-build script
+validates the complete tag independently when `CI_TAG` is set. Builds without
+`CI_TAG` keep the project version settings.
+Incomplete suffixes such as `v1.0.0-` and `v1.0.0-beta` are rejected as well.
 
 ## Before Tagging
 
